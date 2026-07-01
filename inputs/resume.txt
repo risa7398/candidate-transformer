@@ -1,0 +1,26 @@
+Sushmita Vishwakarma
+
+Software Engineer
+
+Email:
+sushmita.v@example.com
+
+Phone:
++91 9876543210
+
+Skills
+Python
+Java
+SQL
+Machine Learning
+Flask
+Git
+Docker
+
+Experience
+Software Engineer at Google
+January 2024 - Present
+
+Education
+B.E. in Artificial Intelligence and Machine Learning
+Ballari Institute of Technology and Management
